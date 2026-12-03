@@ -6,6 +6,7 @@ Live: https://crisfarrossi.github.io/northline-auto-care/
 
 - `index.html`: the site (hero, interactive service explorer, why Northline, about with a visit timeline, sample reviews, FAQ accordion, appointment request form, contact, footer)
 - `about-this-project.html`: designer page with contact details
+- `case-study/index.html`: bilingual (EN/PT) case study with mockups generated from real screenshots
 - `credits.html`: photo credits and licenses (Public Domain Mark / CC BY 2.0) and the font license
 - `css/styles.css`, `js/main.js`, `fonts/` (Archivo, SIL OFL), `images/` (WebP)
 
