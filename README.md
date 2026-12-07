@@ -2,7 +2,7 @@
 
 Single-page website for a **fictional** independent auto repair shop in Raleigh, NC. Static HTML/CSS/JS with no build step and no dependencies.
 
-Live: https://crisfarrossi.github.io/northline-auto-care/
+Live: https://crisfarrossi.com.br/northline-auto-care/
 
 - `index.html`: the site (hero, interactive service explorer, why Northline, about with a visit timeline, sample reviews, FAQ accordion, appointment request form, contact, footer)
 - `about-this-project.html`: designer page with contact details
